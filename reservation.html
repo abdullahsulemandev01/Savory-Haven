@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation | Savory Haven</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo"><span class="logo-icon">🍽</span> Savory Haven</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="reservation.html" class="btn btn-accent btn-sm">Book Table</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Make a Reservation</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Reservation</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="reservation-layout">
+        <!-- Reservation Form -->
+        <div>
+          <div class="section-header" style="text-align: left; margin-bottom: 32px;">
+            <span class="section-label">Book Your Table</span>
+            <h2 class="section-title" style="text-align: left;">Reservation Form</h2>
+            <p class="section-subtitle" style="margin-left: 0;">Fill in the details below and we'll confirm your reservation shortly.</p>
+          </div>
+          <div class="reservation-form-wrapper">
+            <form action="#" method="post" id="reservationForm">
+              <div class="form-group">
+                <label for="res-name">Full Name</label>
+                <input type="text" id="res-name" name="name" placeholder="Enter your full name" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-phone">Phone Number</label>
+                  <input type="tel" id="res-phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                </div>
+                <div class="form-group">
+                  <label for="res-email">Email Address</label>
+                  <input type="email" id="res-email" name="email" placeholder="you@email.com" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-guests">Number of Guests</label>
+                  <select id="res-guests" name="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7 Guests</option>
+                    <option value="8+">8+ Guests (Call us)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" name="date" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="res-time">Preferred Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Select time</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="11:30">11:30 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="12:30">12:30 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="13:30">1:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="res-notes">Special Requests (Optional)</label>
+                <textarea id="res-notes" name="notes" placeholder="Allergies, celebrations, seating preferences..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">Confirm Reservation</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Sidebar Info -->
+        <div>
+          <div class="info-box">
+            <h3>Opening Hours</h3>
+            <ul class="hours-list">
+              <li><span class="day">Monday – Thursday</span><span>11:00 AM – 10:00 PM</span></li>
+              <li><span class="day">Friday</span><span>11:00 AM – 11:00 PM</span></li>
+              <li><span class="day">Saturday</span><span>10:00 AM – 11:00 PM</span></li>
+              <li><span class="day">Sunday</span><span>10:00 AM – 9:00 PM</span></li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Reservation Rules</h3>
+            <ul>
+              <li>Reservations are held for 15 minutes past the booked time.</li>
+              <li>Parties of 8 or more require a phone reservation.</li>
+              <li>Cancellations must be made at least 2 hours in advance.</li>
+              <li>Smart casual dress code is recommended.</li>
+              <li>Children are welcome — high chairs available upon request.</li>
+              <li>Private dining rooms available for groups of 10–30.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Contact Us</h3>
+            <ul>
+              <li>Phone: +1 (555) 123-4567</li>
+              <li>Email: reservations@savoryhaven.com</li>
+              <li>123 Gourmet Street, Food City, FC 10001</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Our Location</h2>
+      </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878459418!3d40.74076684379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635959229408!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-icon">🍽</span> Savory Haven</a>
+          <p>Experience the art of fine dining at Savory Haven.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="menu.html">Private Dining</a></li>
+            <li><a href="menu.html">Catering</a></li>
+            <li><a href="menu.html">Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Mon – Thu</span><span>11:00 AM – 10:00 PM</span></li>
+            <li><span>Friday</span><span>11:00 AM – 11:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM – 11:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 9:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Savory Haven Restaurant. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

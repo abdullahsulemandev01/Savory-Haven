@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Savory Haven</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🍽</span>
+          Savory Haven
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="reservation.html" class="btn btn-accent btn-sm">Book Table</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+<style>
+  .container1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5%;
+    margin-left: 5%;
+  }
+.image-section{
+    flex:1;
+}
+
+.image-section img{
+    width:70%;
+    height:70%;
+    object-fit:cover;
+    margin-top: 10%;
+    border-radius: 10px;
+}
+
+.detail-section{
+    flex:1;
+    padding:40px;
+    text-align: start;
+}
+
+.detail-section h1{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.detail-section p{
+    color:#666;
+    line-height:1.8;
+}
+
+.price{
+    font-size:28px;
+    color:#e67e22;
+    margin:20px 0;
+    font-weight:bold;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#e67e22;
+    color:white;
+    padding:12px 25px;
+    border-radius:5px;
+}
+</style>
+</head>
+<body>
+
+<div class="container1">
+
+    <div class="image-section">
+        <img src="download.jpg" alt="Burger">
+    </div>
+
+    <div class="detail-section">
+        <h1>Zinger Burger</h1>
+
+        <p>
+            Crispy chicken burger with fresh lettuce,
+            cheese and special sauce. Perfect taste for
+            burger lovers.
+        </p>
+
+        <div class="price">Rs. 650</div>
+
+        <a href="#" class="btn">Order Now</a>
+    </div>
+
+</div>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-icon">🍽</span> Savory Haven</a>
+          <p>Experience the art of fine dining at Savory Haven.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="menu.html">Private Dining</a></li>
+            <li><a href="menu.html">Catering</a></li>
+            <li><a href="menu.html">Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Mon – Thu</span><span>11:00 AM – 10:00 PM</span></li>
+            <li><span>Friday</span><span>11:00 AM – 11:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM – 11:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 9:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Savory Haven Restaurant. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

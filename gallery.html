@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Savory Haven</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo"><span class="logo-icon">🍽</span> Savory Haven</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="reservation.html" class="btn btn-accent btn-sm">Book Table</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Gallery</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Gallery</span></div>
+    </div>
+  </section>
+
+  <!-- Food Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Culinary Art</span>
+        <h2 class="section-title">Food Gallery</h2>
+        <p class="section-subtitle">Click any photo to view larger. Use the arrow buttons to see the next image.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/salmon.jpg" alt="Grilled Salmon">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/pizza.jpg" alt="Pizza">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/bbq.jpg" alt="BBQ">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/lobster.jpg" alt="Lobster">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/cake.jpg" alt="Dessert">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/classic-burger.jpg" alt="Burger">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/pasta.jpg" alt="Pasta">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="food">
+          <img src="images/pepperoni.jpg" alt="Pepperoni Pizza">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Restaurant Interior -->
+  <section class="section" style="background: var(--color-bg-alt);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Space</span>
+        <h2 class="section-title">Restaurant Interior</h2>
+        <p class="section-subtitle">Click any photo to view larger. Use the arrow buttons to browse interior photos.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/dining-room.jpg" alt="Main dining room">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/bar.jpg" alt="Bar area">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/fine-dining.jpg" alt="Fine dining setup">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/terrace.jpg" alt="Outdoor terrace">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/private-dining.jpg" alt="Private dining">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery-item" data-gallery="interior">
+          <img src="images/kitchen.jpg" alt="Kitchen view">
+          <div class="gallery-item-overlay"><span>🔍</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="section video-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Behind the Scenes</span>
+        <h2 class="section-title" style="color: white;">Experience Savory Haven</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Take a virtual tour of our restaurant and watch our chefs in action.</p>
+      </div>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/8DxK9wMYOgo" title="Savory Haven Restaurant Tour" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-icon">🍽</span> Savory Haven</a>
+          <p>Experience the art of fine dining at Savory Haven.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="menu.html">Private Dining</a></li>
+            <li><a href="menu.html">Catering</a></li>
+            <li><a href="menu.html">Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Mon – Thu</span><span>11:00 AM – 10:00 PM</span></li>
+            <li><span>Friday</span><span>11:00 AM – 11:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM – 11:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 9:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Savory Haven Restaurant. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
